@@ -1,4 +1,4 @@
-# EXP-MALL-Site-wordpress
+jours# EXP-MALL-Site-wordpress
 # 🌐 Projet WordPress — EXP-MALL
 
 **Type :** Site e-commerce (WordPress)  
@@ -18,10 +18,6 @@ Créer une boutique simple et moderne permettant de présenter les produits et d
 > “Merci infiniment pour l'effort fourni avec les moyens limités de la version gratuite. 
 > Malgré cela, tu as fait ressortir un travail impeccable — c'est à féliciter 👏.”
 
-## 📸 Aperçu
-![Preview du site](screenshots/exp-mall-preview.jpg)
-
----
 
 📩 Si tu veux un site similaire, contacte-moi sur **[ton WhatsApp]**  
 ou découvre d’autres projets sur mon portfolio : [ton lien portfolio].
